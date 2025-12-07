@@ -1,0 +1,22 @@
+# Binaries
+main
+bin/
+*.exe
+*.test
+*.out
+*.pid
+
+# Logs
+logs/
+*.log
+
+# Vendor
+vendor/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
